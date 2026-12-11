@@ -10,8 +10,8 @@
     </categories>
     <tags>
       <tag>视频文稿同步</tag>
-      <tag>恶女不才</tag>
       <tag>吐槽</tag>
+      <tag>恶女不才</tag>
     </tags>
   </entry>
   <entry>
@@ -24,8 +24,8 @@
     </categories>
     <tags>
       <tag>视频文稿同步</tag>
-      <tag>吐槽</tag>
       <tag>再见菈菈</tag>
+      <tag>吐槽</tag>
     </tags>
   </entry>
   <entry>
@@ -121,8 +121,8 @@
       <category>经验分享</category>
     </categories>
     <tags>
-      <tag>建站</tag>
       <tag>零基础</tag>
+      <tag>建站</tag>
     </tags>
   </entry>
   <entry>
@@ -149,9 +149,9 @@
       <category>经验分享</category>
     </categories>
     <tags>
+      <tag>零基础</tag>
       <tag>建站</tag>
       <tag>图床</tag>
-      <tag>零基础</tag>
     </tags>
   </entry>
   <entry>
@@ -163,11 +163,11 @@
       <category>经验分享</category>
     </categories>
     <tags>
-      <tag>建站</tag>
-      <tag>零基础</tag>
       <tag>Hexo</tag>
       <tag>Markdown</tag>
       <tag>YAML</tag>
+      <tag>零基础</tag>
+      <tag>建站</tag>
     </tags>
   </entry>
   <entry>
@@ -179,9 +179,9 @@
       <category>经验分享</category>
     </categories>
     <tags>
-      <tag>建站</tag>
-      <tag>零基础</tag>
       <tag>Hexo</tag>
+      <tag>零基础</tag>
+      <tag>建站</tag>
     </tags>
   </entry>
 </search>
